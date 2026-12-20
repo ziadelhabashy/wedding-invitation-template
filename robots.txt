@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ziadelhabashy.github.io/wedding-invitation-template/sitemap.xml
